@@ -11,7 +11,7 @@
 //* residence volume. Zaps IEAVNP03, needs TNIP800, takes effect at the
 //* next IPL. Applied in step 5 (as in Jay Moseley's installMVS V8) so
 //* SYSC.LINKLIB(SYSCPK) is in the link list from the first IPL, and
-//* later BREXX.LINKLIB(MVSRES) (both not in the master catalog).
+//* later BREXX.LINKLIB(******) (both not in the master catalog).
 //*
 //* Source: https://prince-webdesign.nl/images/downloads/ms00100.zip
 //*   USERMOD.MS00100(@CVRLET), REWORK(20230906), unchanged.

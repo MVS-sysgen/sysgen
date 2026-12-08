@@ -7,8 +7,9 @@
 //* Site setup for BREXX/370 3.1 (FMID TBRX310), after the SMP install
 //* and after MS00100. Takes effect at the next IPL.
 //*
-//* LNKLST00: BREXX.LINKLIB(MVSRES) before SYS2.LINKLIB (link list
-//* way 1, needs MS00100). The rest is the member as sysgen04 made it;
+//* LNKLST00: BREXX.LINKLIB(******) before SYS2.LINKLIB (link list
+//* way 1, needs MS00100; ****** = the IPL volume, so the line fits
+//* any sysres name). The rest is the member as sysgen04 made it;
 //* the original is in SYS1.PARMLIB(LNKLST99).
 //*
 //LNKLST   EXEC PGM=IEBUPDTE,PARM=MOD
@@ -19,7 +20,7 @@
 ./ REPL NAME=LNKLST00,LIST=ALL
 ./ NUMBER NEW1=10,INCR=10
 SYS1.LINKLIB,               IBM LOAD MODULE LIBRARY
-BREXX.LINKLIB(MVSRES),      BREXX/370 (SMP FMID TBRX310)
+BREXX.LINKLIB(******),      BREXX/370 (SMP FMID TBRX310)
 SYS2.LINKLIB,               USER LOAD MODULE LIBRARY
 SYS1.CMDLIB,                IBM TSO COMMAND LIBRARY
 SYS2.CMDLIB,                USER TSO COMMAND LIBRARY

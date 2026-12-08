@@ -1679,7 +1679,7 @@ class sysgen:
                     "ZP60014" : "Adds CLIST control variable and built-in function extensions.",
                     "ZP60015" : "Extends the JES2 job search for the STATUS TSO command.",
                     "ZP60016" : "Extends the JES2 job search for the STATUS TSO command.",
-                    "ZP60017" : "Moves the master trace table to CSA.",
+                    "ZP60017" : "Moves the master trace table to CSA and increases it from 24K to 64K.",
                     "ZP60018" : "Report module name/entry point if PSW address is in PLPA.",
                     "ZP60019" : "Causes recording of CPU time when TIME=1440 coded in JCL.",
                     "ZP60020" : "Removes the SYSLIN blksize limit of 3200 on the Linkage Editor.",
@@ -2036,7 +2036,7 @@ class sysgen:
             self.check_maxcc(job.name)
 
         # Link list way 1 (ug-install-linklist-ms): MS00100 (applied in
-        # step 5) lets LNKLST00 name BREXX.LINKLIB(MVSRES), which is
+        # step 5) lets LNKLST00 name BREXX.LINKLIB(******) (the IPL volume), which is
         # cataloged in UCPUB001, not the master catalog. Takes effect at the
         # next IPL.
         self.submit_file('jcl/brexxcfg.jcl')
