@@ -145,7 +145,7 @@ SUPP=NOSUP,                        /*MESSAGE SUPPRESSION OPTION      */+
 COLD,                              /*RESTART OPTION   - COLD/WARM    */+
 APBUF=(192,,128),                  /*ACE STORAGE POOL                */+
 CRPLBUF=(281,,181),                /*RPL COPY POOL                   */+
-IOBUF=(128,512,104,F),             /*FIXED IO (GP-5/2009)            */+
+IOBUF=(50,3992,40,F),              /*FIXED IO (GP-5/2009)            */+
 LFBUF=(32,,32,F),                  /*LARGE FIXED BUFFER POOL         */+
 LPBUF=(146,,146),                  /*LARGE PAGEBLE BUFFER POOL       */+
 NPBUF=(134,,70,F),                 /*NON WS FMCB                     */+
