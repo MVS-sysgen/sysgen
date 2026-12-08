@@ -67,7 +67,7 @@ STREAM   DS    0C                                                       66810030
          DC    C'rev: @VERSN@'                                          66810114
          DC    X'11C3F9'    SBA(4,10)                                   66810120
 * (4,10) Bold/Intense (FG) Cyan                                         66810130
-         DC    X'2841F82842F5'                                          66810140
+         DC    X'2841002842F5'                                          66810140
          DC    C'MM'                                                    66810150
          DC    5C' '                                                    66810160
          DC    C'MM VV'                                                 66810170
@@ -85,7 +85,7 @@ STREAM   DS    0C                                                       66810030
          DC    9C' '                                                    66810290
          DC    X'11C5C9'    SBA(5,10)                                   66810300
 * (5,10) Bold/Intense (FG) Cyan                                         66810310
-         DC    X'2841F82842F5'                                          66810320
+         DC    X'2841002842F5'                                          66810320
          DC    C'MMM   MMM VV'                                          66810330
          DC    5C' '                                                    66810340
          DC    C'VV SS    SS'                                           66810350
@@ -97,7 +97,7 @@ STREAM   DS    0C                                                       66810030
          DC    C' '                                                     66810410
          DC    X'11C57D'    SBA(5,62)                                   66810420
 * (5,62) Bold/Intense (FG) Cyan                                         66810430
-         DC    X'2841F82842F5'                                          66810440
+         DC    X'2841002842F5'                                          66810440
          DC    C'EE'                                                    66810450
          DC    X'11C650'    SBA(6,1)                                    66810460
 * (6,1) Normal Display                                                  66810470
@@ -105,7 +105,7 @@ STREAM   DS    0C                                                       66810030
          DC    9C' '                                                    66810490
          DC    X'11C6D9'    SBA(6,10)                                   66810500
 * (6,10) Bold/Intense (FG) Cyan                                         66810510
-         DC    X'2841F82842F5'                                          66810520
+         DC    X'2841002842F5'                                          66810520
          DC    C'MMMM MMMM VV'                                          66810530
          DC    5C' '                                                    66810540
          DC    C'VV SS'                                                 66810550
@@ -121,7 +121,7 @@ STREAM   DS    0C                                                       66810030
          DC    9C' '                                                    66810650
          DC    X'11C7E9'    SBA(7,10)                                   66810660
 * (7,10) Bold/Intense (FG) Cyan                                         66810670
-         DC    X'2841F82842F5'                                          66810680
+         DC    X'2841002842F5'                                          66810680
          DC    C'MM MMM MM VV'                                          66810690
          DC    5C' '                                                    66810700
          DC    C'VV  '                                                  66810710
@@ -138,7 +138,7 @@ STREAM   DS    0C                                                       66810030
          DC    9C' '                                                    66810820
          DC    X'11C8F9'    SBA(8,10)                                   66810830
 * (8,10) Bold/Intense (FG) Cyan                                         66810840
-         DC    X'2841F82842F5'                                          66810850
+         DC    X'2841002842F5'                                          66810850
          DC    C'MM  M  MM  VV   VV'                                    66810860
          DC    5C' '                                                    66810870
          DC    C'SSSS'                                                  66810880
@@ -154,7 +154,7 @@ STREAM   DS    0C                                                       66810030
          DC    9C' '                                                    66810980
          DC    X'114AC9'    SBA(9,10)                                   66810990
 * (9,10) Bold/Intense (FG) Cyan                                         66811000
-         DC    X'2841F82842F5'                                          66811010
+         DC    X'2841002842F5'                                          66811010
          DC    C'MM'                                                    66811020
          DC    5C' '                                                    66811030
          DC    C'MM  VV   VV'                                           66811040
@@ -172,7 +172,7 @@ STREAM   DS    0C                                                       66810030
          DC    9C' '                                                    66811160
          DC    X'114BD9'    SBA(10,10)                                  66811170
 * (10,10) Bold/Intense (FG) Cyan                                        66811180
-         DC    X'2841F82842F5'                                          66811190
+         DC    X'2841002842F5'                                          66811190
          DC    C'MM'                                                    66811200
          DC    5C' '                                                    66811210
          DC    C'MM   VV VV   SS    SS    //'                           66811220
@@ -184,7 +184,7 @@ STREAM   DS    0C                                                       66810030
          DC    C' '                                                     66811280
          DC    X'114C4D'    SBA(10,62)                                  66811290
 * (10,62) Bold/Intense (FG) Cyan                                        66811300
-         DC    X'2841F82842F5'                                          66811310
+         DC    X'2841002842F5'                                          66811310
          DC    C'EE'                                                    66811320
          DC    X'114C60'    SBA(11,1)                                   66811330
 * (11,1) Normal Display                                                 66811340
@@ -192,7 +192,7 @@ STREAM   DS    0C                                                       66810030
          DC    9C' '                                                    66811360
          DC    X'114CE9'    SBA(11,10)                                  66811370
 * (11,10) Bold/Intense (FG) Cyan                                        66811380
-         DC    X'2841F82842F5'                                          66811390
+         DC    X'2841002842F5'                                          66811390
          DC    C'MM'                                                    66811400
          DC    5C' '                                                    66811410
          DC    C'MM    VVV'                                             66811420
@@ -209,7 +209,7 @@ STREAM   DS    0C                                                       66810030
          DC    21C' '                                                   66811530
          DC    X'1150E5'    SBA(14,22)                                  66811540
 * (14,22) Bold/Intense (FG) Green                                       66811550
-         DC    X'2841F82842F4'                                          66811560
+         DC    X'2841002842F4'                                          66811560
          DC    C'Welcome to MVS Community Edition'                      66811570
          DC    X'11D1C5'    SBA(14,54)                                  66811580
 * (14,54) Normal Display                                                66811590
@@ -217,7 +217,7 @@ STREAM   DS    0C                                                       66810030
          DC    18C' '                                                   66811610
          DC    X'11D1F2'    SBA(15,19)                                  66811620
 * (15,19) Bold/Intense (FG) Green                                       66811630
-         DC    X'2841F82842F4'                                          66811640
+         DC    X'2841002842F4'                                          66811640
          DC    C'Based on the Jay Moseley MVS3.8j Sysgen'               66811650
          DC    X'11D2D9'    SBA(15,58)                                  66811660
 * (15,58) Normal Display                                                66811670
