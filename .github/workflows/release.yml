@@ -27,6 +27,13 @@ jobs:
             echo 'notes<<EOF_NOTES'
             echo '## Commits'
             git log --no-merges --format='- %h: %s (%an)' "$range"
+            echo
+            echo '## Docker'
+            echo "[\`mainframed767/mvsce:${GITHUB_REF_NAME#v}\`](https://hub.docker.com/r/mainframed767/mvsce/tags?name=${GITHUB_REF_NAME#v})"
+            echo
+            echo '```'
+            echo "docker pull mainframed767/mvsce:${GITHUB_REF_NAME#v}"
+            echo '```'
             if [ -n "$prev" ]; then
               echo
               echo "**Full Changelog**: https://github.com/${GITHUB_REPOSITORY}/compare/${prev}...${GITHUB_REF_NAME}"

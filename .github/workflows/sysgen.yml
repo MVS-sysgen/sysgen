@@ -65,6 +65,15 @@ jobs:
           artifacts: "/mvsce/MVSCE/README.md,/mvsce/MVSCE.release.*.tar"
           allowUpdates: true
           removeArtifacts: true
+          body: |
+            Rolling build of `main` at ${{ github.sha }}.
+
+            ## Docker
+            [`mainframed767/mvsce:latest`](https://hub.docker.com/r/mainframed767/mvsce/tags?name=latest)
+
+            ```
+            docker pull mainframed767/mvsce:latest
+            ```
       - name: Move MVS/CE TAR file
         shell: bash
         run: |
