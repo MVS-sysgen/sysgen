@@ -7,7 +7,35 @@ on:
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 jobs:
+  changelog:
+    name: Release notes
+    runs-on: [ubuntu-latest]
+    outputs:
+      notes: ${{ steps.notes.outputs.notes }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: List commits since the previous tag
+        id: notes
+        shell: bash
+        run: |
+          prev=$(git describe --tags --abbrev=0 --match 'v*' "${GITHUB_REF_NAME}^" 2>/dev/null || true)
+          range=${prev:+$prev..}${GITHUB_REF_NAME}
+          {
+            echo 'notes<<EOF_NOTES'
+            echo '## Commits'
+            git log --no-merges --format='- %h: %s (%an)' "$range"
+            if [ -n "$prev" ]; then
+              echo
+              echo "**Full Changelog**: https://github.com/${GITHUB_REPOSITORY}/compare/${prev}...${GITHUB_REF_NAME}"
+            fi
+            echo 'EOF_NOTES'
+          } >> "$GITHUB_OUTPUT"
+
   mvsce-sysgen:
+    needs: changelog
     name: MVS 3.8j System Generation Release
     runs-on: [ubuntu-latest]
     container:
@@ -52,9 +80,11 @@ jobs:
         with:
           token: "${{ secrets.GITHUB_TOKEN }}"
           prerelease: false
-          name: "MVS/CE Sysgen"
+          name: "MVS/CE Sysgen ${{ github.ref_name }}"
           artifacts: "/mvsce/MVSCE/README.md,/mvsce/MVSCE.release.*.tar"
           allowUpdates: true
+          body: ${{ needs.changelog.outputs.notes }}
+          makeLatest: true
       - name: Move MVS/CE TAR file
         shell: bash
         run: |

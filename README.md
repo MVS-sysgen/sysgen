@@ -1,5 +1,10 @@
 # MVS Community Edition Sysgen
 
+[![Build](https://github.com/MVS-sysgen/sysgen/actions/workflows/sysgen.yml/badge.svg?branch=main)](https://github.com/MVS-sysgen/sysgen/actions/workflows/sysgen.yml)
+[![Release build](https://github.com/MVS-sysgen/sysgen/actions/workflows/release.yml/badge.svg)](https://github.com/MVS-sysgen/sysgen/actions/workflows/release.yml)
+[![Latest release](https://img.shields.io/github/v/release/MVS-sysgen/sysgen?sort=semver)](https://github.com/MVS-sysgen/sysgen/releases/latest)
+[![Latest build](https://img.shields.io/badge/download-latest%20main%20build-orange)](https://github.com/MVS-sysgen/sysgen/releases/tag/latest)
+
 ![NETSOL](/screenshots/01_netsol.png)
 
 To use this version of MVS you can download the current release and run `bash start_mvs.sh`.
